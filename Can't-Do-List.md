@@ -1,0 +1,4 @@
+The List Of Can't Add to tvtvus-xml
+●Can't Add
+1.[adult swim] (Each Coast) - in Hulu, CN(Cartoon Network) and [adult swim] Have a separate Channel, But in EPG.
+CN and [as] Are Marged.
