@@ -9,4 +9,4 @@ The List Of Can't Add to tvtvus-xml
 # Fixed
 
 1.[adult swim] - in Hulu, CN(Cartoon Network) and [adult swim] Have a separate Channel, But in EPG. CN and [as] Are Marged. 
- A. Fubotv (Currently, Channwl Was Dropped) Have A Separeted EPG.
+ A. Fubotv (Currently, Channel Was Dropped) Have A Separeted EPG.
