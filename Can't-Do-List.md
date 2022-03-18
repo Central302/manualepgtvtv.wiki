@@ -1,9 +1,9 @@
 The List Of Can't Add to tvtvus-xml
-# ●Can't Add
+# Can't Add
 
 # Will Not Add
-MLS/NBA/NHL/NFL League pass - Channels Are Different for Cable Provider.
-Religion Channels - Skip Due to My Worktime, You Can Use Instead Simply _TBN.us_
+1. MLS/NBA/NHL/NFL League pass - Channels Are Different for Cable Provider.
+2.  Religion Channels - Skip Due to My Worktime, You Can Use Instead Simply _TBN.us_
 
 # Fixed
 
