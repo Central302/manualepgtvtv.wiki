@@ -1,1 +1,1 @@
-Welcome to the manualepgtvtv wiki!
+Note of iptv-org-epg and iptv.
