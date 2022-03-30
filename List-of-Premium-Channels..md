@@ -7,7 +7,8 @@ Due to Avoid DMCA (My Openion),I'll Skip These Channels. [United States Broadcas
 * CinePlex Channels
 * AMC Plus
 * Sony Movies
-(Sports Channel)
+
+Sports Channel
 * ESPN (Including SEC,ACC,LHN)
 * FOX Sports (Including Big Ten Network)
 * beIN Sports
